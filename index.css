@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy-blue: #0A1F44;
+  --royal-black: #0B0B0B;
+  --accent-gold: #D4AF37; /* لمسة ذهبية للفخامة */
+}
+
+body {
+  direction: rtl;
+  background-color: var(--royal-black);
+  color: #ffffff;
+  font-family: 'Inter', 'Noto Sans Arabic', sans-serif;
+}
+
+.glass-card {
+  background: rgba(10, 31, 68, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  border-color: var(--navy-blue);
+  transform: translateY(-5px);
+}
